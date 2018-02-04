@@ -1,6 +1,6 @@
 Welcome to the DistrictBuilder wiki!
 
-== Development Setup
+# Development Setup
 
 There are great notes on the README about how to set up a build in vagrant. Setting up the build environment directly through docker is also possible:
 
