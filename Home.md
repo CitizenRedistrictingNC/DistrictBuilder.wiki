@@ -6,8 +6,7 @@ There are great notes on the README about how to set up a build in vagrant. Sett
 
 ```
 ./scripts/update
-./scripts/load_development_data
-docker-compose exec django ./manage.py createsuperuser
+./scripts/configure_va_demo
 
 # while the load command above runs, you can
 # run this to start up the rest of the processes:
